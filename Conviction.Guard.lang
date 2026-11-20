@@ -2,15 +2,15 @@
 # One group per English text (en=...), then each language. check-ini lists what is missing.
 
 en=CRASH & CLASH CHECK
-fr=CONTRÔLE PLANTAGES & CONFLITS
-it=CONTROLLO CRASH E CONFLITTI
-de=ABSTURZ- & KONFLIKTPRÜFUNG
-es=CONTROL DE FALLOS Y CONFLICTOS
+fr=PLANTAGES & CONFLITS
+it=CRASH E CONFLITTI
+de=ABSTURZ- & KONFLIKTCHECK
+es=FALLOS Y CONFLICTOS
 nb=KRASJ- OG KONFLIKTSJEKK
 nl=CRASH- & CONFLICTCONTROLE
 sv=KRASCH- & KROCKKONTROLL
-da=NEDBRUDS- OG KONFLIKTTJEK
-ru=ПРОВЕРКА СБОЕВ И КОНФЛИКТОВ
+da=NEDBRUDS- & KONFLIKTTJEK
+ru=СБОИ И КОНФЛИКТЫ
 uk=ЗБОЇ ТА КОНФЛІКТИ
 zh=崩溃与冲突检查
 ar=فحص الأعطال والتعارض
