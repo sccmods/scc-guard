@@ -1,0 +1,58 @@
+# Conviction.Guard: the INI's ;@ text in every language the mod manager offers. UTF-8.
+# One group per English text (en=...), then each language. check-ini lists what is missing.
+
+en=CRASH & CLASH CHECK
+fr=CONTRÔLE PLANTAGES & CONFLITS
+it=CONTROLLO CRASH E CONFLITTI
+de=ABSTURZ- & KONFLIKTPRÜFUNG
+es=CONTROL DE FALLOS Y CONFLICTOS
+nb=KRASJ- OG KONFLIKTSJEKK
+nl=CRASH- & CONFLICTCONTROLE
+sv=KRASCH- & KROCKKONTROLL
+da=NEDBRUDS- OG KONFLIKTTJEK
+ru=ПРОВЕРКА СБОЕВ И КОНФЛИКТОВ
+uk=ЗБОЇ ТА КОНФЛІКТИ
+zh=崩溃与冲突检查
+ar=فحص الأعطال والتعارض
+
+en=Tells you which mod crashed the game, or changes the same code as another mod.
+fr=Indique quel mod a fait planter le jeu ou modifie le même code qu'un autre mod.
+it=Indica quale mod ha fatto crashare il gioco o modifica lo stesso codice di un'altra mod.
+de=Zeigt, welche Mod das Spiel abstürzen ließ oder denselben Code wie eine andere Mod ändert.
+es=Te dice qué mod ha hecho fallar el juego o modifica el mismo código que otro mod.
+nb=Viser hvilken modd som krasjet spillet, eller som endrer samme kode som en annen modd.
+nl=Meldt welke mod de game liet crashen, of dezelfde code wijzigt als een andere mod.
+sv=Visar vilken modd som kraschade spelet, eller som ändrar samma kod som en annan modd.
+da=Fortæller, hvilken mod der fik spillet til at gå ned, eller som ændrer samme kode som en anden mod.
+ru=Показывает, какой мод вызвал сбой игры или меняет тот же код, что и другой мод.
+uk=Показує, який мод спричинив збій гри або змінює той самий код, що й інший мод.
+zh=告诉你是哪个模组导致游戏崩溃，或与另一模组修改了同一处代码。
+ar=يخبرك أي تعديل تسبب في تعطل اللعبة، أو يغير الشيفرة نفسها التي يغيرها تعديل آخر.
+
+en=SAVE CRASH DUMPS
+fr=ENREGISTRER LES VIDAGES
+it=SALVA DUMP DEI CRASH
+de=CRASH-DUMPS SPEICHERN
+es=GUARDAR VOLCADOS DE FALLOS
+nb=LAGRE KRASJDUMPER
+nl=CRASHDUMPS OPSLAAN
+sv=SPARA KRASCHDUMPAR
+da=GEM NEDBRUDSDUMPS
+ru=СОХРАНЯТЬ ДАМПЫ СБОЕВ
+uk=ЗБЕРІГАТИ ДАМПИ ЗБОЇВ
+zh=保存崩溃转储
+ar=حفظ ملفات التعطل
+
+en=Saves a memory dump when the game crashes.
+fr=Enregistre un vidage mémoire quand le jeu plante.
+it=Salva un dump della memoria quando il gioco va in crash.
+de=Speichert bei einem Absturz ein Speicherabbild.
+es=Guarda un volcado de memoria cuando el juego falla.
+nb=Lagrer en minnedump når spillet krasjer.
+nl=Slaat een geheugendump op als de game crasht.
+sv=Sparar en minnesdump när spelet kraschar.
+da=Gemmer et hukommelsesdump, når spillet går ned.
+ru=Сохраняет дамп памяти при сбое игры.
+uk=Зберігає дамп пам’яті, коли гра аварійно завершується.
+zh=游戏崩溃时保存内存转储。
+ar=يحفظ تفريغا للذاكرة عند تعطل اللعبة.
